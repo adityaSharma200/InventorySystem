@@ -50,7 +50,7 @@ public class Product
         if (string.IsNullOrWhiteSpace(newName))
             throw new ArgumentException("Name required", nameof(newName));
 
-        this.Name = newName;
+        this.Name = newName; 
     }
 
 }
